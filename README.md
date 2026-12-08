@@ -47,8 +47,8 @@ frozen comment. They're deliberately language-agnostic:
 - `gitleaks` — secret scanning
 - `actionlint` — GitHub Actions workflow linting
 - `shellcheck` — shell scripts
-- `hadolint` — Dockerfiles, through Docker (`hadolint-docker`), so nothing to
-  install; it only runs once the repo has a Dockerfile
+- `hadolint` — Dockerfiles, with the binary pinned in `mise.toml`, so no
+  Docker daemon is needed; it only runs once the repo has a Dockerfile
 - `commitlint` — [Conventional Commits](https://www.conventionalcommits.org/),
   at the `commit-msg` stage
 
